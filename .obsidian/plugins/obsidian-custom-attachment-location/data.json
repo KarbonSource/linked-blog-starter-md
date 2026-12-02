@@ -1,5 +1,5 @@
 {
-  "attachmentFolderPath": "./assets/{{noteFileName}}",
+  "attachmentFolderPath": "99 - Meta/Images/{{noteFilepath}}/{{noteFileName}}",
   "attachmentRenameMode": "Only pasted images",
   "attachmentUnitFolderPaths": [
     "99 - Meta/Images/${notepath}/${notename}"
@@ -50,7 +50,7 @@
   "shouldCollectAttachmentsAutomatically": false,
   "shouldCommitBulkOperations": false,
   "shouldDeduplicateIdenticalAttachments": false,
-  "shouldFollowObsidianAttachmentLocation": true,
+  "shouldFollowObsidianAttachmentLocation": false,
   "shouldKeepNamesOfPastedNonScreenshotFiles": false,
   "shouldPreserveImageMetadata": false,
   "shouldRenameCollectedAttachments": false,
