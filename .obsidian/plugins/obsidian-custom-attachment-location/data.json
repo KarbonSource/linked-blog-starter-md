@@ -2,7 +2,7 @@
   "attachmentFolderPath": "./assets/{{noteFileName}}",
   "attachmentRenameMode": "Only pasted images",
   "attachmentUnitFolderPaths": [
-    "99 - Meta/Images/${notepath}"
+    "99 - Meta/Images/${notepath}/${notename}"
   ],
   "collectAttachmentUsedByMultipleNotesMode": "Skip",
   "collectedAttachmentFileName": "",
