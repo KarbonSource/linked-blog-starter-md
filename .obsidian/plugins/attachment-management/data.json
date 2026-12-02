@@ -8,7 +8,7 @@
   },
   "dateFormat": "YYYYMMDDHHmm",
   "excludeExtensionPattern": "",
-  "autoRenameAttachment": false,
+  "autoRenameAttachment": true,
   "excludedPaths": "",
   "excludePathsArray": [],
   "excludeSubpaths": false,
