@@ -1,5 +1,5 @@
 {
-  "attachmentFolderPath": "99 - Meta/Images/{{noteFilepath}}",
+  "attachmentFolderPath": "99 - Meta/Images/{{noteFolderName}}",
   "attachmentRenameMode": "Only pasted images",
   "attachmentUnitFolderPaths": [
     "99 - Meta/Images/${notepath}/${notename}"
@@ -18,7 +18,7 @@
   "excludeExtensionsFromMultipleNotesCheck": [],
   "excludePathsFromAttachmentCollecting": [],
   "excludePathsFromMultipleNotesCheck": [],
-  "generatedAttachmentFileName": "file-{{date:{momentJsFormat:'YYYYMMDDHHmmssSSS'}}}",
+  "generatedAttachmentFileName": "{{noteFileName}}",
   "insertedLinkText": "",
   "jpegQuality": 0.8,
   "manuallyRenamedAttachmentFileName": "",
