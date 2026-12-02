@@ -1,5 +1,5 @@
 {
-  "attachmentFolderPath": "99 - Meta/Images/{{noteFilepath}}/{{noteFileName}}",
+  "attachmentFolderPath": "99 - Meta/Images/{{noteFilepath}}",
   "attachmentRenameMode": "Only pasted images",
   "attachmentUnitFolderPaths": [
     "99 - Meta/Images/${notepath}/${notename}"
