@@ -28,6 +28,8 @@
   "dbfolder",
   "advanced-canvas",
   "obsidian-spaced-repetition",
+  "obsidian-git",
   "attachment-management",
-  "obsidian-git"
+  "obsidian-custom-attachment-location",
+  "advanced-rename-and-delete-handler"
 ]
