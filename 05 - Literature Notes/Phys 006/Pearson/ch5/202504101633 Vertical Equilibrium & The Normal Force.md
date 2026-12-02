@@ -12,15 +12,7 @@ equilibrium doesn't mean the object isn't moving, rather the object is not accel
 
 ![[202504101633 Vertical Equilibrium & The Normal Force.png|400]]![[202504101633 Vertical Equilibrium & The Normal Force-1.png|300]]
 ![[202504101633 Vertical Equilibrium & The Normal Force-2.png]]
-
-```handdrawn-ink
-{
-	"versionAtEmbed": "0.3.4",
-	"filepath": "99 - Meta/Images/Ink/Drawing/2025.4.10 - 16.42pm.drawing",
-	"width": 500,
-	"aspectRatio": 1
-}
-```
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Pearson/ch5/202504101633 Vertical Equilibrium & The Normal Force.md/202504101633 Vertical Equilibrium & The Normal Force.png]]
 
 ![[202504101633 Vertical Equilibrium & The Normal Force-3.png]]
 
