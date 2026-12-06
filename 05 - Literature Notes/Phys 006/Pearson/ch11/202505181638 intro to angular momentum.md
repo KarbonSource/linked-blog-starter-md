@@ -4,7 +4,7 @@ tags:
 aliases:
 ---
 # 202505181638
-![[202505181638 intro to angular momentum.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Pearson/ch11/202505181638 intro to angular momentum.md/202505181638 intro to angular momentum.png]]
 
 # ‌
 ---

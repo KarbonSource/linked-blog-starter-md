@@ -4,7 +4,7 @@ tags:
 aliases:
 ---
 # 202504102026
-![[202504102026 Centripetal Forces.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Pearson/ch5/202504102026 Centripetal Forces.md/202504102026 Centripetal Forces.png]]
 
 # ‌
 ---

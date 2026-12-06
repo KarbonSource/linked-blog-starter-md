@@ -4,7 +4,7 @@ tags:
 aliases:
 ---
 # 202505171506
-![[202505171506 Spring and elastic potential energy-1.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Pearson/ch7/202505171506 Spring and elastic potential energy.md/202505171506 Spring and elastic potential energy-1.png]]
 
 
 # ‌

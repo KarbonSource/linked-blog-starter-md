@@ -4,8 +4,8 @@ tags:
 aliases:
 ---
 # 202505112308
-![[202505112308.png]]
-![[202505112308 Vertical Forces & Acceleration.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Pearson/ch4/202505112308 Vertical Forces & Acceleration.md/202505112308.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Pearson/ch4/202505112308 Vertical Forces & Acceleration.md/202505112308 Vertical Forces & Acceleration.png]]
 
 
 # ‌

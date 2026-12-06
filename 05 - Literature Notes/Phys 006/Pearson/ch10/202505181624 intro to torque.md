@@ -4,7 +4,7 @@ tags:
 aliases:
 ---
 # 202505181624
-![[202505181624 intro to torque.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Pearson/ch10/202505181624 intro to torque.md/202505181624 intro to torque.png]]
 
 # ‌
 ---

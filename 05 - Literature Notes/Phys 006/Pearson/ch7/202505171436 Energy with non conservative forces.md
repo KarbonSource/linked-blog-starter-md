@@ -4,7 +4,7 @@ tags:
 aliases:
 ---
 # 202505171436
-![[202505171436 Energy with non conservative forces.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Pearson/ch7/202505171436 Energy with non conservative forces.md/202505171436 Energy with non conservative forces.png]]
 
 # ‌
 ---

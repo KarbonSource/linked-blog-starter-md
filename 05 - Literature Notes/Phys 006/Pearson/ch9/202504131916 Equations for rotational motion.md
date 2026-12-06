@@ -4,8 +4,8 @@ tags:
 aliases:
 ---
 # 202504131916
-![[202504131916 Equations for rotational motion.png]]
-![[202504131916 Equations for rotational motion-1.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Pearson/ch9/202504131916 Equations for rotational motion.md/202504131916 Equations for rotational motion.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Pearson/ch9/202504131916 Equations for rotational motion.md/202504131916 Equations for rotational motion-1.png]]
 
 # ‌
 ---
