@@ -12,7 +12,7 @@ Examples: mass, length, time, and temp
 
 If a quantity posses these two properties then it is a physical quantity: its numerical magnitude and the unit at which it is measured i.e. 15cm
 
-![[Pasted image 20250114085829.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Physics terms/202501140838 Physical Quantity.md/Pasted image 20250114085829.png]]
 # ‌
 ---
 # Flashcards

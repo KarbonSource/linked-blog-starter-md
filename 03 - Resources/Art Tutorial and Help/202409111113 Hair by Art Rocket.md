@@ -11,7 +11,7 @@ It is good to work with s curves even when the hair is straight. It can be a lon
 # About lineart
 Erase messy lines and go over them when necessary. You don't need to over-zoom and glue your face on the screen to be sure the lines are perfect. You are most likely to be the only one that will be able to spot your small mistakes.
 In this phase, you can make the lines thicker where they intersect or where shadows will be, as it will give your lines more depth.
-![[Pasted image 20240911115857.png|300]]
+![[99 - Meta/Images/03 - Resources/Art Tutorial and Help/202409111113 Hair by Art Rocket.md/Pasted image 20240911115857.png|300]]
 
 # Shading
 Once you have the base color added, define where your light source is. remember your basic lessons about ball shading. Lay out a general shape with the shading color.
@@ -22,7 +22,7 @@ Once the general shape is defined, you can polish it until your liking. But as y
 # Highlights
 They state that this is the fun part, they may be right. They like to use the airbrush the skin color on the bangs, so when they add white highlights on top, it will show.
 If you don't know what color to use, you can take the hair color, create a new layer, set the blending mode to add (glow), and then add blobs, triangles, lines, etc. then use hue and saturation to change the color to a tone that matches.
-![[Pasted image 20240911120102.png|300]]![[Pasted image 20240911120116.png|300]]
+![[99 - Meta/Images/03 - Resources/Art Tutorial and Help/202409111113 Hair by Art Rocket.md/Pasted image 20240911120102.png|300]]![[Pasted image 20240911120116.png|300]]
 
 
 ---

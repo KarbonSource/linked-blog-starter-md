@@ -165,15 +165,15 @@ The pronunciation of katakana is the same and its combinations are the same as h
 - roughly four types of kanji based on their formation
 ## 1. Pictograms
 Some kanji are made from pictures
-![[Pasted image 20241028114908.png|400]]
+![[99 - Meta/Images/05 - Literature Notes/Genki 1/202410252238 Japanese writing system.md/Pasted image 20241028114908.png|400]]
 ## 2. Simple Ideograms
 Some kanji are made of dots and lines to represent number or abstract concepts
-![[Pasted image 20241028115314.png|400]]
+![[99 - Meta/Images/05 - Literature Notes/Genki 1/202410252238 Japanese writing system.md/Pasted image 20241028115314.png|400]]
 ## 3. Compound Ideograms
 Some Kanji are made from the combination of two or more kanji
-![[Pasted image 20241028115410.png|400]]
+![[99 - Meta/Images/05 - Literature Notes/Genki 1/202410252238 Japanese writing system.md/Pasted image 20241028115410.png|400]]
 ## 4. Phonetic-ideographic Characters
-![[Pasted image 20241028115535.png|400]]
+![[99 - Meta/Images/05 - Literature Notes/Genki 1/202410252238 Japanese writing system.md/Pasted image 20241028115535.png|400]]
 
 # ‌
 ---

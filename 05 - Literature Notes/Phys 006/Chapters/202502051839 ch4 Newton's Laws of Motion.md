@@ -20,7 +20,7 @@ When a force involves direct contact, push or pull, this is called a  contact fo
 
 ---
 **Normal Force**: a force exerted on an object by any surface with which it is in contact with. A perpendicular force
-![[Pasted image 20250205191928.png|300]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202502051839 ch4 Newton's Laws of Motion.md/Pasted image 20250205191928.png|300]]
 
 **Friction Force**: A force exerted on an object by a surface acts parallel to the surface, in the direction that opposes sliding.
 
@@ -39,7 +39,7 @@ Forces applied at a point on an object have the same effect as a single force eq
 We add force vectors by its components in terms of $\overrightarrow{F}$.
 
 We often need to find the vector sum of all forces acting on an object. this is called net force acting on an object $\Sigma{F}$.
-![[Pasted image 20250206150049.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202502051839 ch4 Newton's Laws of Motion.md/Pasted image 20250206150049.png]]
 
 So $\Sigma{F}$ is read as the vector sum of force or the net force.
 
@@ -57,16 +57,16 @@ In three dimensional problems we will also have a z-component
 The forces that affect an object's motion are **external force**, those forces exerted on the object by other objects in its environment.
 
 when no net external force acts on an object, the object either remains at rest or moves with constant velocity in a straight line.
-![[Pasted image 20250206151634.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202502051839 ch4 Newton's Laws of Motion.md/Pasted image 20250206151634.png]]
 
 The tendency of an object to keep moving once it is set in motion is called **inertia**. 
 
 When an object is either at rest or moving with constant velocity, we say that the object is in **equilibrium**. For an object to be in equilibrium, it must be acted on by no forces, or by several forces such that their vector sum that is, the net external force - is zero:
-![[Pasted image 20250206152414.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202502051839 ch4 Newton's Laws of Motion.md/Pasted image 20250206152414.png]]
 
 ## Inertial Frames of Reference
 A frame of reference in which Newton's first law is valid is called an inertial frame of reference, sometimes called the law of inertia. 
-![[Pasted image 20250206153250.png|]]
+[](99%20-%20Meta/Images/05%20-%20Literature%20Notes/Phys%20006/Chapters/202502051839%20ch4%20Newton's%20Laws%20of%20Motion.md/Pasted%20image%2020250206153250.png)
 
 # 4.3 Newton's Second Law
 ## Mass and Force
@@ -76,7 +76,7 @@ m = $\frac{|\Sigma{\overrightarrow{F}}|}{a}$  or  |$\Sigma{\overrightarrow{F}}$|
 
 Mass is a quantitative measure of inertia. The greater an object’s mass, the more the object “resists” being accelerated. The SI unit of mass is the **kilogram**. The kilogram is officially defined in terms of  of the definitions of the second and the meter as well as the value of a fundamental quantity called Planck’s constant. We can use this definition:
 
-![[Pasted image 20250206195927.png|500]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202502051839 ch4 Newton's Laws of Motion.md/Pasted image 20250206195927.png|500]]
 
 1 newton = (1 kilogram)(1 meter per second squared)
 1 N = 1 kg x m/s<sup>2</sup>
@@ -85,21 +85,21 @@ m<sub>1</sub>a<sub>1</sub> = m<sub>2</sub>a<sub>2</sub>
 $\frac{m_2}{m_1}$ = $\frac{a_1}{a_2}$
 
 For the same net external force, the ratio of the masses of two objects is the inverse of the ratio of their accelerations.
-![[Pasted image 20250207072904.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202502051839 ch4 Newton's Laws of Motion.md/Pasted image 20250207072904.png]]
 
 ## Stating Newton's Second Law
 If a combination of of forces $\overrightarrow{F}$<sub>1</sub>, $\overrightarrow{F}$<sub>2</sub>, $\overrightarrow{F}$<sub>3</sub>, and so on is applied to an object, the object will have the same acceleration vector $\overrightarrow{a}$ as when only a single force is applied, if that single force is equal to the vector sum of $\overrightarrow{F}$.
 
 **Newton's second law of motion**: if a net external force acts on an object, the object accelerates. The direction of acceleration is the same as the direction of the net external force. The mass of the object time the acceleration vector of the object equals the net external force vector.
 
-![[Pasted image 20250207073832.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202502051839 ch4 Newton's Laws of Motion.md/Pasted image 20250207073832.png]]
 
 An alternative statement is that the acceleration of an object is equal to the net external force acting on the object divided by the object's mass:
 $\overrightarrow{a}$ = $\frac{\Sigma{\overrightarrow{F}}}{m}$
 The basic relationship between force and motion.
 
 ## Using Newton's Second Law
-![[Pasted image 20250207074605.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202502051839 ch4 Newton's Laws of Motion.md/Pasted image 20250207074605.png]]
 
 # 4.4 Mass and Weight
 The weight of an object is the gravitational force that the earth exerts on the object.
@@ -113,7 +113,7 @@ To understand the relationship between mass and weight, not that a freely fallin
 	F = ma = (1kg)(9.8 m/s<sup>2</sup>) = 9.8 kg x m/s<sup>2</sup> = 9.8 N
 
 The force that makes the object accelerate downward is its weight
-![[Pasted image 20250207075941.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202502051839 ch4 Newton's Laws of Motion.md/Pasted image 20250207075941.png]]
 
 Hence the magnitude w of an object's weight is directly proportional to its mass m.
 	$\overrightarrow{w}$ = m$\overrightarrow{g}$ 
@@ -125,8 +125,8 @@ Mass plays two rather different roles in mechanics. The weight of an object is p
 
 # 4.5 Newton's Third Law
 A force acting on an object is always the result of its interaction with another object, so forces always com in pairs.
-![[Pasted image 20250207081851.png]]
-![[Pasted image 20250207081917.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202502051839 ch4 Newton's Laws of Motion.md/Pasted image 20250207081851.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202502051839 ch4 Newton's Laws of Motion.md/Pasted image 20250207081917.png]]
 
 In the statement of Newton's third law, "action" and "reaction" are the two opposite forces; we sometimes refer to the as an action-reaction pair. We often say simply that the forces are "equal and opposite" meaning that they have equal magnitudes and opposite directions.
 

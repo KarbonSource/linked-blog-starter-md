@@ -24,7 +24,7 @@ we use the word "model" to mean either a small scale replica. In physics a model
 Experiments require measurements and we generally use numbers to describe the result of measurements. Any number that is used to describe a physical phenomenon quantitatively is called a [[202501140838 Physical Quantity|physical quantity]]
 
 Sometimes we define a [[202501140838 Physical Quantity|physical quantity]] by describing how to calculate it from other quantities we can measure such as speed (distance (m) over time (s))
-![[Pasted image 20250114091124.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250114091124.png]]
 
 # 1.4 Using and converting units
 We use equations to express relationships among physical quantities represented by algebraic symbols (example d=vt)
@@ -49,24 +49,24 @@ A [[202501140838 Physical Quantity|physical quantity]] is described with a singl
 Displacement is a change in the position of an object. It is a [[202501161424 Vector Quantity|vector quantity]] because we must state how far an object moves and in what direction. We usually represent Vector symbols with an arrow above them. This is to remind us that vectors are different from scalar quantities.
 
 If two vectors move in the same direction they are parallel, if they also have the magnitude they are equal no matter where they are located
-![[Pasted image 20250116190437.png|200]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250116190437.png|200]]
 In disposition if vector 1 has the same magnitude of vector 2 but moves in the opposite direction, vector 1 is equal to the negative of vector 2
-![[Pasted image 20250116190853.png|200]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250116190853.png|200]]
 When to vector move in the opposite direction whether they have the same magnitude or not they are antiparallel. The magnitude of a [[202501161424 Vector Quantity|vector quantity]] is scalar and is always positive
-![[Pasted image 20250116193848.png|200]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250116193848.png|200]]
 
 ## Vector Addition and Subtraction
 Vector C is the Vector sum or resultant of the displacement of Vector A and Vector B
-![[Pasted image 20250116194724.png|100]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250116194724.png|100]]
 
 The order of terms in a vector sum doesn't matter. In other words vector addition obeys the commutative law.
 
 # 1.8 Components of Vectors
-![[Pasted image 20250117072032.png|200]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250117072032.png|200]]
 For Vector A we begin with a rectangular coordinate system of axes. If we think of vector A as a displacement vector, we can regard vector A as the sum of a displacement parallel to the x and y axis, these are labeled as A<sub>x</sub> and A<sub>y</sub>. A<sub>x</sub> and A<sub>y</sub> these are the components of vectors
-![[Pasted image 20250117073256.png|400]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250117073256.png|400]]
 We can calculate the components of vector A if we know the magnitude A and its direction. The direction of the vector will be described by its angle relative to some reference direction
-![[Pasted image 20250117074156.png|300]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250117074156.png|300]]
 
 ## Using Components to do Vector Calculations
 
@@ -77,31 +77,31 @@ A unit vector is a vector that has a magnitude of 1, with no units. It's only pu
 [[202501170756 Unit Vectors|Unit vectors]] provide a convenient notation for many expressions involving component of vectors. we always include a caret or hat (^)
 
 In a xy-coordinate system we define unit vector $\hat{i}$ that points in the direction of the positive x-axis. We define unit vector $\hat{j}$ that points in the direction of the positive y-axis.
-![[Pasted image 20250117081726.png|150]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250117081726.png|150]]
 
 Using [[202501170756 Unit Vectors|unit vectors]] we can describe $\overrightarrow{R}$ as the vector sum of two vectors $\overrightarrow{A}$ and $\overrightarrow{B}$
-![[Pasted image 20250117082143.png|200]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250117082143.png|200]]
 vector k^ points in the direction of the positive z-axis
-![[Pasted image 20250117082428.png|400]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250117082428.png|400]]
 # 1.10 Products of Vectors
 Vectors are not ordinary numbers, so we can't directly apply ordinary multiplication to vectors. Scalar product yields a result that is a [[202501161423 Scalar quantity|scalar quantity]]. The second, the vector product, yields another vector.
 
 ## Scalar Product
 To define the scalar product $\overrightarrow{A}$ $\cdot$ $\overrightarrow{B}$ we draw the two vectors A and B with their tails at the same point. The angle $\phi$ between their direction.
-![[Pasted image 20250117102024.png|300]]![[Pasted image 20250117102044.png|300]]![[Pasted image 20250117102119.png|300]]
-![[Pasted image 20250117103057.png|]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250117102024.png|300]]![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250117102044.png|300]]![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250117102119.png|300]]
+[](99%20-%20Meta/Images/05%20-%20Literature%20Notes/Phys%20006/Chapters/202501131531%20Ch%201%20Units,%20physical%20quantities%20and%20vectors.md/Pasted%20image%2020250117103057.png)
 We can define $\overrightarrow{A}$ $\cdot$ $\overrightarrow{B}$ to be the magnitude of $\overrightarrow{B}$ multiplied by the components of $\overrightarrow{A}$  in the direction of $\overrightarrow{B}$ 
 
 The scalar product is a [[202501161423 Scalar quantity|scalar quantity]], not a vector, and it may be positive, negative, or zero.
 
 when $\phi$ is between 0 and 90 degrees, cos$\phi$ > 0 and the scalar product is positive. When $\phi$ is between 90 and 180 degrees so cos$\phi$ < 0, the component of $\overrightarrow{B}$ in the direction of $\overrightarrow{A}$ is negative, and $\overrightarrow{A}\cdot\overrightarrow{B}$ is negative. Finally, when $\phi$ = 90 degrees $\overrightarrow{A}\cdot\overrightarrow{B}=0$ . The scalar product of two perpendicular vectors is always zero.
-![[Pasted image 20250117195023.png|250]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250117195023.png|250]]
 For any two vectors $\overrightarrow{A}$ and $\overrightarrow{B}$ , $ABcos\phi\ = BAcos\phi$ this means that $\overrightarrow{A}\cdot\overrightarrow{B} = \overrightarrow{B}\cdot\overrightarrow{A}$. The scalar product obeys the commutative law of multiplication; the order of the two vectors doesn't matter.
 
 ## Using components to Calculate the scalar product
 We can calculate the scalar product $\overrightarrow{A}\cdot\overrightarrow{B}$ directly if we know the x-,y- and z-components of $\overrightarrow{A}$ and $\overrightarrow{B}$ 
-![[Pasted image 20250117201259.png|300]]
-![[Pasted image 20250117210344.png|500]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250117201259.png|300]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Chapters/202501131531 Ch 1 Units, physical quantities and vectors.md/Pasted image 20250117210344.png|500]]
 # ‌
 ---
 # Flashcards

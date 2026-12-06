@@ -6,7 +6,7 @@ aliases:
   - Kinematic equation
 ---
  # Kinematic equations
-![[Pasted image 20250122093544.png]]
+![[99 - Meta/Images/05 - Literature Notes/Phys 006/Physics terms/202501220934 Kinematic equations.md/Pasted image 20250122093544.png]]
 
 
 # ‌

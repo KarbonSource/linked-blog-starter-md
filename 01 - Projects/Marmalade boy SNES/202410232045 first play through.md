@@ -5,14 +5,14 @@ tags:
   - Tech/Gaming
 aliases:
 ---
-# ![[Pasted image 20241024193733.png|400]]
+# ![[99 - Meta/Images/01 - Projects/Marmalade boy SNES/202410232045 first play through.md/Pasted image 20241024193733.png|400]]
 こんにちは!
 このゲームの                      
 <ruby>進行役<rt>しんこうやく</rt></ruby>の<ruby>茗子<rt>めいこ</rt></ruby>です
 
 Hello, I'm Meiko, the host for this game
 
-# ![[Pasted image 20241024231317.png|400]]
+# ![[99 - Meta/Images/01 - Projects/Marmalade boy SNES/202410232045 first play through.md/Pasted image 20241024231317.png|400]]
 今から、<ruby>遊<rt>あそ</rt></ruby>び<ruby>方<rt>かた</rt></ruby>の
 <ruby>説明<rt>せつめい</rt></ruby>をするね
 

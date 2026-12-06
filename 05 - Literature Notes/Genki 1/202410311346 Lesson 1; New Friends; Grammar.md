@@ -21,7 +21,7 @@ Where ___ stands for the thing that is talked about, or the "topic" i.e.
 せんこうはにほんごです　(my) major is the Japanese language.
 
 pattern X wa Y desu to identify a person or a thing X as item Y.
-![[Pasted image 20241031151900.png|300]]
+![[99 - Meta/Images/05 - Literature Notes/Genki 1/202410311346 Lesson 1; New Friends; Grammar.md/Pasted image 20241031151900.png|300]]
 わたしはスー・キムです　I am Sue Kim.
 やましたさんはせんせいです　Mr. Yamashita is a teacher
 メアリーさんはアメリカじんです　Mary is an American
@@ -57,7 +57,7 @@ No is a particle that connects two nouns. No is very versatile, it can act like 
 にほんのだいがく     A College in Japan
 
 The main idea always comes at the end, with any further description placed before it.
-![[Pasted image 20241031164229.png|300]]
+![[99 - Meta/Images/05 - Literature Notes/Genki 1/202410311346 Lesson 1; New Friends; Grammar.md/Pasted image 20241031164229.png|300]]
 
 # Expression Notes 2
 ## あの
