@@ -75,6 +75,7 @@
   "pageHeader": [],
   "macros": [],
   "explorer": [],
+  "emptyState": [],
   "textToolbarCommands": [],
   "hide": {
     "statusbar": [
