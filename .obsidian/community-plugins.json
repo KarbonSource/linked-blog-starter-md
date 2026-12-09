@@ -11,7 +11,6 @@
   "remember-cursor-position",
   "obsidian-tts",
   "editing-toolbar",
-  "obsidian-excalidraw-plugin",
   "obsidian-furigana",
   "ink",
   "cmdr",
@@ -32,5 +31,6 @@
   "consistent-attachments-and-links",
   "obsidian-custom-attachment-location",
   "advanced-rename-and-delete-handler",
-  "obsidian-paste-image-rename"
+  "obsidian-paste-image-rename",
+  "vault-caretaker"
 ]
