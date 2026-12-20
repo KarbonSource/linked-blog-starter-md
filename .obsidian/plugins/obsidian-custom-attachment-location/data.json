@@ -12,6 +12,8 @@
   "defaultImageSize": "",
   "defaultImageSizeDimension": "width",
   "downloadNetworkImages": false,
+  "downloadedNetworkImageAttachmentFileName": "",
+  "downloadedNetworkImageAttachmentFolderPath": "",
   "droppedFileAttachmentFileName": "",
   "droppedFileAttachmentFolderPath": "",
   "duplicateNameSeparator": " ",
@@ -35,6 +37,12 @@
   "pastedImageAttachmentFileName": "",
   "pastedImageAttachmentFolderPath": "",
   "pluginDataFolder": "@Plugin sync data (DO NOT REMOVE)",
+  "propertyImageDownloadsExcludedProperties": [
+    "source",
+    "url"
+  ],
+  "propertyImageDownloadsIncludedProperties": [],
+  "propertyImageDownloadsMode": "Off",
   "proposedRenameDeleteSettings": null,
   "renameAttachmentsCreatedByOtherPluginsMode": "None",
   "renamedAttachmentFileName": "",
@@ -66,5 +74,10 @@
   "specialCharacters": "#^[]|*\\<>:?/\"",
   "specialCharactersReplacement": "-",
   "timeoutInSeconds": 5,
-  "version": "17.5.0"
+  "version": "17.6.1",
+  "__obsidianLib": {
+    "changelogNotice": {
+      "lastSeenVersion": "17.6.1"
+    }
+  }
 }

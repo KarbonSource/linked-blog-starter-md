@@ -30,10 +30,12 @@
   "pathCompatibilityPlatforms": [
     "Windows"
   ],
+  "pathEntrySyntaxVersion": 2,
   "rememberedWindowsVaultRootPathLength": 41,
   "reportPath": "consistency-report.md",
   "severityOverrides": [],
   "sharedAttachmentPaths": [],
+  "shouldAcceptAttachmentSubfolders": true,
   "shouldAddOriginalNameAsAlias": true,
   "shouldCheckEveryPlatform": false,
   "shouldCommitBulkOperations": false,
@@ -43,5 +45,10 @@
   "sidecarNoteNamePattern": "{{fileName}}.md",
   "treatAsAttachmentExtensions": [
     ".excalidraw.md"
-  ]
+  ],
+  "__obsidianLib": {
+    "changelogNotice": {
+      "lastSeenVersion": "3.0.0"
+    }
+  }
 }
