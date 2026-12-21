@@ -21,6 +21,7 @@
   ],
   "forbiddenCharacterReplacement": "-",
   "forbiddenCharacterReplacements": [],
+  "frontmatterSchemas": [],
   "ignoredPaths": [],
   "isAutoRepairEnabled": true,
   "isConsistentAttachmentsAndLinksImportAnswered": true,
@@ -41,6 +42,7 @@
   "shouldCommitBulkOperations": false,
   "shouldCreateNoteToPreserveOriginalName": false,
   "shouldNormalizeUnicodeNames": true,
+  "shouldOfferReadableBlockIdRename": true,
   "shouldUseGitHistory": true,
   "sidecarNoteNamePattern": "{{fileName}}.md",
   "treatAsAttachmentExtensions": [
@@ -48,7 +50,7 @@
   ],
   "__obsidianLib": {
     "changelogNotice": {
-      "lastSeenVersion": "3.0.0"
+      "lastSeenVersion": "3.1.0"
     }
   }
 }
